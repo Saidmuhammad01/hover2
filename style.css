@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-color: #dcdcdc;
+}
+
+nav {
+    margin: auto;
+    width: 1280px;
+    height: 65px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.one {
+    width: 95px;
+    height: 45px;
+    background-color: #FFF6E4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.two {
+    width: 95px;
+    height: 45px;
+    background-color: #FF8A00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+svg {
+    margin-left: 180px;
+}
+
+.category {
+    width: 177px;
+    height: 44px;
+    background-color: #FF8A00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-left: 180px;
+    margin-top: 30px;
+
+}
+
+.big{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 26px;
+    margin-top: 30px;
+    margin-right: 28px;
+}
+
+.big2{
+    width: 166px;
+    height: 166px;
+    background-color: white;
+}
+
+.item{
+    width: 166px;
+    height: 36px;
+    margin-bottom: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFF6E4;
+    color: #FF8A00;
+}
+
+
+
+.ota{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reklama{
+    width: 261px;
+    height: 384px;
+    margin-right: 29px;
+    margin-top: 100px;
+    background-color: #FFFFFF;
+    padding: 10px;
+}
+
+
+
+.ota{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.reklama{
+    width: 261px;
+    height: 384px;
+    background-color: white;
+    padding: 10px;
+    
+}
+
+.reklama img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.tur{
+    color: gray;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.reklama h3{
+    margin-top: 5px;
+}
+
+.reklama p{
+    margin-top: 8px;
+}
+
+.past{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.past a{
+    text-decoration: none;
+    color: orange;
+    background-color: #FFF6E4;
+    width: 60px;
+    height: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
